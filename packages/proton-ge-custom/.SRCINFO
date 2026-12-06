@@ -1,6 +1,6 @@
 pkgbase = proton-ge-custom
 	pkgdesc = Compatibility tool for Steam Play based on Wine and additional components
-	pkgver = GE_Proton11_16
+	pkgver = GE_Proton11_17
 	pkgrel = 1
 	epoch = 1
 	url = https://github.com/gloriouseggroll/proton-ge-custom
@@ -21,7 +21,7 @@ pkgbase = proton-ge-custom
 	backup = usr/share/steam/compatibilitytools.d/proton-ge-custom/user_settings.py
 	source = ntsync.conf
 	sha512sums = ac2bd634838ffe6b90f2637e229013f0993fc1013271dbeefd216dc262a8bb79e4a5ce15a75cbfcb0c3b521d32f4ebe1ed25a6b066b99cc327b60bd6d7212e6f
-	source_x86_64 = GE-Proton11-16_1.tar.gz::https://github.com/gloriouseggroll/proton-ge-custom/releases/download/GE-Proton11-16/GE-Proton11-16-x86_64.tar.gz
-	sha512sums_x86_64 = ea6d7c8b0f9f1bda56d89887674491cdf23f197b23be6c559e932469c47216dd321ca2bc7d12d4f63bc985e2e9b390464749bbb421b7d30026fa4b8fda264822
+	source_x86_64 = GE-Proton11-17_1.tar.gz::https://github.com/gloriouseggroll/proton-ge-custom/releases/download/GE-Proton11-17/GE-Proton11-17-x86_64.tar.gz
+	sha512sums_x86_64 = 2647ad987bfb49c8a1c86214a1b8c2b09e7d37247717bbd0a57001c0d5970ff4867991c081cc25ff83e2b53d8effc36d144ae45608e7ddf6a62c366776124016
 
 pkgname = proton-ge-custom
