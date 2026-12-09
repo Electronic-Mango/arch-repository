@@ -1,6 +1,6 @@
 pkgbase = visual-studio-code
 	pkgdesc = Visual Studio Code (vscode): Editor for building and debugging modern web and cloud applications (official tarball version)
-	pkgver = 1.149.0
+	pkgver = 1.150.0
 	pkgrel = 1
 	url = https://code.visualstudio.com/
 	arch = x86_64
@@ -32,7 +32,7 @@ pkgbase = visual-studio-code
 	options = !strip
 	source = code.desktop
 	sha256sums = 8ff7386e99e55dcaff69c93baa655d9d75d54a68d116aece3b0d6b22457233e5
-	source_x86_64 = visual-studio-code-1.149.0.tar.gz::https://update.code.visualstudio.com/1.149.0/linux-x64/stable
-	sha256sums_x86_64 = f1ded37104f5e121d475256593bf47de8863ad404237e8c7110d8edf54e19d46
+	source_x86_64 = visual-studio-code-1.150.0.tar.gz::https://update.code.visualstudio.com/1.150.0/linux-x64/stable
+	sha256sums_x86_64 = eec9b2fef7f202ea964c29f4ad27a0925f5980e4b9932207a6555cd875661105
 
 pkgname = visual-studio-code
