@@ -49,7 +49,7 @@ find_rule='/^build()[[:space:]]*{/,/^}/ {
 sed -i \
     -e 's/pkgname=proton-cachyos-slr/pkgname=proton-cachyos-slr-v3/' \
     -e 's/-slr-x86_64/-slr-x86_64_v3/' \
-    -e 's/s|##DISPLAY_NAME##|[^|]*|/s|##DISPLAY_NAME##|Proton CachyOS ${_srctag}|/' \
+    -e 's/s|##DISPLAY_NAME##|[^|]*|/s|##DISPLAY_NAME##|Proton CachyOS|/' \
     -e "${find_rule}" \
     PKGBUILD
 
