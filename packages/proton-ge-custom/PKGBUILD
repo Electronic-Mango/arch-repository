@@ -26,7 +26,7 @@ _unpacked="${_pkgver}-x86_64"
 
 build() {
     find -type f -name "*.reg" -exec sed -i 's/"LogPixels"=dword:00000060/"LogPixels"=dword:000000c0/' -- {} \;
-    sed -i 's/"display_name" "GE-Proton\(.*\)-x86_64"/"display_name" "Proton GE \1"/' "${_unpacked}"/compatibilitytool.vdf
+    sed -i 's/"display_name" "GE-Proton\(.*\)-x86_64"/"display_name" "Proton GE"/' "${_unpacked}"/compatibilitytool.vdf
 }
 
 package() {
