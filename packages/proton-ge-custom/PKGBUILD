@@ -1,9 +1,9 @@
 # Maintainer: Electronic-Mango <78230210+Electronic-Mango@users.noreply.github.com>
 
 pkgname=proton-ge-custom
-_pkgver=GE-Proton11-17
+_pkgver=GE-Proton11-18
 pkgver=${_pkgver//-/_}
-pkgrel=2
+pkgrel=1
 epoch=1
 
 pkgdesc="Compatibility tool for Steam Play based on Wine and additional components"
@@ -20,7 +20,7 @@ backup=("usr/share/steam/compatibilitytools.d/${pkgname}/user_settings.py")
 source=("ntsync.conf")
 source_x86_64=(${_pkgver}_${pkgrel}.tar.gz::${url}/releases/download/${_pkgver}/${_pkgver}-x86_64.tar.gz)
 sha512sums=('ac2bd634838ffe6b90f2637e229013f0993fc1013271dbeefd216dc262a8bb79e4a5ce15a75cbfcb0c3b521d32f4ebe1ed25a6b066b99cc327b60bd6d7212e6f')
-sha512sums_x86_64=('2647ad987bfb49c8a1c86214a1b8c2b09e7d37247717bbd0a57001c0d5970ff4867991c081cc25ff83e2b53d8effc36d144ae45608e7ddf6a62c366776124016')
+sha512sums_x86_64=('230e7bb99d35f3755203dbde878fabad0add8449647beb3ba761acdadb3170480ce4456cb4ae58324f2b3713c7471cb64439b9dfd6249f705636178a5d045b93')
 
 _unpacked="${_pkgver}-x86_64"
 
