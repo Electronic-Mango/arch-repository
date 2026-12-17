@@ -1,6 +1,6 @@
 pkgbase = proton-wineland-v3
 	pkgdesc = Compatibility tool for Steam Play based on Wine with Wayland improvements and additional components
-	pkgver = 11.0_20261211_hf1
+	pkgver = 11.0_20261217
 	pkgrel = 1
 	epoch = 1
 	url = https://github.com/nanomatters/proton-cachyos
@@ -17,7 +17,7 @@ pkgbase = proton-wineland-v3
 	options = !strip
 	options = emptydirs
 	backup = usr/share/steam/compatibilitytools.d/proton-wineland-v3/user_settings.py
-	source_x86_64 = 11.0-20261211-hf1_1.tar.gz::https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261211-hf1/proton-wineland-11.0-20261211-hf1-x86_64_v3.tar.xz
-	sha512sums_x86_64 = 68451bd82419904ea9c5800e519e6eeacdcc74369a4c0eda6061783964853f2fbbe67cd8911b2a78128fb73ead75c5e72670763833481e8c5250c5f0db948097
+	source_x86_64 = 11.0-20261217_1.tar.gz::https://github.com/nanomatters/proton-cachyos/releases/download/wineland-11.0-20261217/proton-wineland-11.0-20261217-x86_64_v3.tar.xz
+	sha512sums_x86_64 = af142e8b76495a3a5a6f07f5c22377622b44ac416ce8a7f19e2f6f863bf3d1b8d7c91364b7def669eacfb6ce302b3f7817911cde1b4414e4a65879330c5dc6cb
 
 pkgname = proton-wineland-v3
