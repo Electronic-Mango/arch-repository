@@ -1,7 +1,7 @@
 # Maintainer: Electronic-Mango <78230210+Electronic-Mango@users.noreply.github.com>
 
 pkgname=visual-studio-code
-pkgver=1.151.0
+pkgver=1.151.1
 pkgrel=1
 pkgdesc='Visual Studio Code (vscode): Editor for building and debugging modern web and cloud applications (official tarball version)'
 arch=('x86_64')
@@ -46,7 +46,7 @@ optdepends=(
 source=("code.desktop")
 source_x86_64=("${pkgname}-${pkgver}.tar.gz::https://update.code.visualstudio.com/${pkgver}/linux-x64/stable")
 sha256sums=('8ff7386e99e55dcaff69c93baa655d9d75d54a68d116aece3b0d6b22457233e5')
-sha256sums_x86_64=('ce460d23c1e556c9f14030c19fbd056ca0224f1028c05b8833fcd9933472eac2')
+sha256sums_x86_64=('c1deb877948ed2fc6245ed022871e965c75111387ca7a379006008d5386e8255')
 _vscode_dir="VSCode-linux-x64"
 
 package() {
