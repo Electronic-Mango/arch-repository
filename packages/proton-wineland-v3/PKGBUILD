@@ -1,7 +1,7 @@
 # Maintainer: Electronic-Mango <78230210+Electronic-Mango@users.noreply.github.com>
 
 pkgname=proton-wineland-v3
-_pkgver=11.0-20261226
+_pkgver=11.0-20261231
 pkgver=${_pkgver//-/_}
 pkgrel=1
 epoch=1
@@ -16,7 +16,7 @@ provides=('proton-wineland-v3' 'proton')
 backup=("usr/share/steam/compatibilitytools.d/${pkgname}/user_settings.py")
 
 source_x86_64=(${_pkgver}_${pkgrel}.tar.gz::${url}/releases/download/wineland-${_pkgver}/proton-wineland-${_pkgver}-x86_64_v3.tar.xz)
-sha512sums_x86_64=('935b780dd7237416b277cdff1ad45703883a71e2e4eca689e419d16041bf4b2c8a2461d01f537897e012b759e94f7434ee55bb80d563cc6ad3e9315bed5d0286')
+sha512sums_x86_64=('8f735e3245ad7383d8790fc56a7b3700ec1978722bfb820889700f8702068b8385aba1efdca8783f9adc88d84a51d792bc46990731f72b9f9f3c90ccfc0f700f')
 
 _unpacked="proton-wineland-${_pkgver}-x86_64_v3"
 
